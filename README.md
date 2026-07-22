@@ -5,9 +5,10 @@
 ## התקנה (פקודה אחת)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/USERNAME/REPO/main/install.sh | bash
+curl -fsSL https://github.com/danich789/efind/blob/main/install.sh | bash
 ```
-
+https://github.com/danich789/efind/blob/main/efind.sh
+https://github.com/danich789/efind/blob/main/install.sh
 לאחר מכן:
 
 ```bash
@@ -22,7 +23,7 @@ pkg update
 pkg install fd fzf termux-api coreutils -y
 
 mkdir -p ~/bin
-curl -fsSL https://raw.githubusercontent.com/USERNAME/REPO/main/efind.sh -o ~/bin/efind
+curl -fsSL https://github.com/danich789/efind/blob/main/efind.sh -o ~/bin/efind
 chmod +x ~/bin/efind
 
 echo 'export PATH="$HOME/bin:$PATH"' >> ~/.bashrc
