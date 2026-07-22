@@ -7,8 +7,7 @@
 ```bash
 curl -fsSL https://raw.githubusercontent.com/danich789/efind/97b7ab4ec12c46eb360e0d64e580bd51715091d7/install.sh | bash
 ```
-https://github.com/danich789/efind/blob/main/efind.sh
-https://github.com/danich789/efind/blob/main/install.sh
+
 לאחר מכן:
 
 ```bash
