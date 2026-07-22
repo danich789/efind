@@ -2,7 +2,8 @@
 # install.sh - התקנה אוטומטית של efind ל-Termux
 set -euo pipefail
 
-RAW_URL="https://raw.githubusercontent.com/USERNAME/REPO/main/efind.sh"
+RAW_URL="https://github.com/danich789/efind/blob/main/efind.sh"
+
 
 GREEN='\033[0;32m'; YELLOW='\033[0;33m'; RED='\033[0;31m'; NC='\033[0m'
 
