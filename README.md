@@ -5,7 +5,8 @@
 ## התקנה (פקודה אחת)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/danich789/efind/97b7ab4ec12c46eb360e0d64e580bd51715091d7/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/danich789/efind/main/efind.sh -o ~/bin/efind
+chmod +x ~/bin/efind
 ```
 
 לאחר מכן:
