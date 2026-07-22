@@ -2,9 +2,7 @@
 # install.sh - התקנה אוטומטית של efind ל-Termux
 set -euo pipefail
 
-RAW_URL="https://raw.githubusercontent.com/danich789/efind/refs/heads/main/efind.sh"
-
-
+RAW_URL="https://raw.githubusercontent.com/danich789/efind/main/efind.sh"
 
 GREEN='\033[0;32m'; YELLOW='\033[0;33m'; RED='\033[0;31m'; NC='\033[0m'
 
@@ -20,6 +18,8 @@ chmod +x "$HOME/bin/efind"
 # הוספה ל-PATH אם עוד לא קיים
 SHELL_RC="$HOME/.bashrc"
 [ -n "${ZSH_VERSION:-}" ] && SHELL_RC="$HOME/.zshrc"
+
+touch "$SHELL_RC"
 
 if ! grep -q 'HOME/bin' "$SHELL_RC" 2>/dev/null; then
   echo 'export PATH="$HOME/bin:$PATH"' >> "$SHELL_RC"
